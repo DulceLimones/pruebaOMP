@@ -1,0 +1,4 @@
+﻿  pruebaOMP.cpp
+C:\proyectos\IA\advanced\1\ia-20260130T155244Z-3-001\ia\nube\pruebaOMP\pruebaOMP\pruebaOMP.cpp(20,18): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\proyectos\IA\advanced\1\ia-20260130T155244Z-3-001\ia\nube\pruebaOMP\pruebaOMP\pruebaOMP.cpp(21,24): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  pruebaOMP.vcxproj -> C:\proyectos\IA\advanced\1\ia-20260130T155244Z-3-001\ia\nube\pruebaOMP\Debug\pruebaOMP.exe
